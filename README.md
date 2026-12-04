@@ -1,22 +1,21 @@
-# <Your Name Here>
+# Tyler Burke
 
-Hello, GitHub! 👋
+BYU-Idaho Computer Science student minoring in Business Management.
 
-I'm Tyler Burke, a student at Brigham Young University-Idaho interested in Project Management working on a Computer Science degree. Welcome to my GitHub profile!
+I am interested in project management, product management, cloud computing, and building useful software. My experience includes managing staff and operations at the BYU-Idaho Ropes Course, supporting students as a Cloud Foundations teaching assistant, and coordinating programs for hundreds of participants.
 
-## About Me
+## Certifications
 
-- I'm currently learning Python, JavaScript, and software development fundamentals, with a focus on building interactive websites and improving my problem-solving skills.
-- My goals are to become a skilled software developer, build meaningful projects, and develop strong technical and leadership skills that will help me manage and contribute to real-world software projects.
-- Ask me about Python programming, JavaScript basics, web development, or projects I'm working on for my computer science classes.
+AWS Certified Cloud Practitioner
+BYU-Idaho Web and Computer Programming Certificate
 
 ## Technologies and Tools
 
 - Proficient in: Python, HTML, CSS, JavaScript, C#, and SQL
 - Skills: AWS certified
 
-## Let's Connect!
+## Connect
 
-- Here is my LinkedIn: https://www.linkedin.com/in/tyler-burke-aa380631b/
+- Here is my LinkedIn: www.linkedin.com/in/tyler-burke04
 
 Feel free to explore my repositories and don't hesitate to reach out.
