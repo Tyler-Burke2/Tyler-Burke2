@@ -6,8 +6,8 @@ I am interested in project management, product management, cloud computing, and 
 
 ## Certifications
 
-AWS Certified Cloud Practitioner
-BYU-Idaho Web and Computer Programming Certificate
+- AWS Certified Cloud Practitioner
+- BYU-Idaho Web and Computer Programming Certificate
 
 ## Technologies and Tools
 
