@@ -16,6 +16,6 @@ I am interested in project management, product management, cloud computing, and 
 
 ## Connect
 
-- Here is my LinkedIn: www.linkedin.com/in/tyler-burke04
+- Here is my LinkedIn: https://www.linkedin.com/in/tyler-burke04
 
 Feel free to explore my repositories and don't hesitate to reach out.
